@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "title": "Libanus M.",
+  "title": "Libanus (mountain)",
   "id": "678267",
   "bbox": [
     36.116667,
@@ -44,7 +44,7 @@
       "properties": {
         "description": "verified in Google Earth 2013.",
         "location_precision": "precise",
-        "title": "location of Libanus M.",
+        "title": "Imagery location of Libanus M.",
         "link": "http://pleiades.stoa.org/places/678267/location-of-libanus-m"
       }
     }

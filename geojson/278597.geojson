@@ -2,6 +2,12 @@
   "type": "FeatureCollection",
   "title": "Ad Mercurios",
   "id": "278597",
+  "bbox": [
+    -5.93182,
+    35.69404,
+    -5.93182,
+    35.69404
+  ],
   "description": "An ancient place, cited: BAtlas 28 unlocated Ad Mercurios",
   "names": [
     "Ad Mercurios"
@@ -9,7 +15,13 @@
   "features": [
     {
       "type": "Feature",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.93182,
+          35.69404
+        ]
+      },
       "properties": {
         "description": "representative point"
       }

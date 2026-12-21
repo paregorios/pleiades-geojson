@@ -1,0 +1,118 @@
+{
+  "type": "FeatureCollection",
+  "title": "obelisci Isei Campensis",
+  "id": "674353782",
+  "bbox": [
+    12.4730705,
+    41.8979741,
+    12.4775597,
+    41.8993204
+  ],
+  "description": "A group of obelisks numbering 9 or more that were excavated in the Campus Martius near the church of Santa Maria Sopra Minerva. Once part of the Iseum and likely erected in pairs in the first century BCE, these objects have been dispersed to other locations in Rome (and Florence), with some repurposed for use in Renaissance and early modern monuments.",
+  "connectsWith": [
+    "423025",
+    "422863"
+  ],
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4757945906,
+          41.8987473202
+        ]
+      },
+      "properties": {
+        "description": "representative point"
+      }
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4767295,
+            41.899319
+          ],
+          [
+            12.4767315,
+            41.8993045
+          ],
+          [
+            12.4767503,
+            41.8993059
+          ],
+          [
+            12.4767484,
+            41.8993204
+          ],
+          [
+            12.4767295,
+            41.899319
+          ]
+        ]
+      },
+      "id": "osm-location-of-obelisco-macuteo",
+      "type": "Feature",
+      "properties": {
+        "description": "Location based on OpenStreetMap",
+        "location_precision": "precise",
+        "title": "OSM location of Obelisco Macuteo",
+        "link": "http://pleiades.stoa.org/places/674353782/osm-location-of-obelisco-macuteo"
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4775597,
+          41.8979741
+        ]
+      },
+      "id": "osm-location-of-elephant-and-obelisk",
+      "type": "Feature",
+      "properties": {
+        "description": "Representative location based on OpenStreetMap",
+        "location_precision": "precise",
+        "title": "OSM location of Elephant and Obelisk",
+        "link": "http://pleiades.stoa.org/places/674353782/osm-location-of-elephant-and-obelisk"
+      }
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4730705,
+            41.8989638
+          ],
+          [
+            12.4730723,
+            41.8989457
+          ],
+          [
+            12.4730978,
+            41.898947
+          ],
+          [
+            12.473096,
+            41.8989651
+          ],
+          [
+            12.4730705,
+            41.8989638
+          ]
+        ]
+      },
+      "id": "osm-location-of-obelisk-of-piazza-navona",
+      "type": "Feature",
+      "properties": {
+        "description": "Location based on OpenStreetMap",
+        "location_precision": "precise",
+        "title": "OSM location of Obelisk of Piazza Navona",
+        "link": "http://pleiades.stoa.org/places/674353782/osm-location-of-obelisk-of-piazza-navona"
+      }
+    }
+  ]
+}

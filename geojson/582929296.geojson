@@ -1,0 +1,113 @@
+{
+  "type": "FeatureCollection",
+  "title": "Tepe Damghani",
+  "id": "582929296",
+  "bbox": [
+    57.7032703,
+    36.1965677,
+    57.7094995,
+    36.2004308
+  ],
+  "description": "Settlement in northeastern Iran inhabited from the Chalcolithic Period through the early Iron Age (4th-mid-2nd millennia BCE).",
+  "names": [
+    "Tepe Damghani"
+  ],
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.7063407547,
+          36.1988516007
+        ]
+      },
+      "properties": {
+        "description": "representative point"
+      }
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.7051954,
+            36.1965677
+          ],
+          [
+            57.7033509,
+            36.1988887
+          ],
+          [
+            57.7032808,
+            36.1991924
+          ],
+          [
+            57.7032703,
+            36.1993267
+          ],
+          [
+            57.7042181,
+            36.1993753
+          ],
+          [
+            57.7059002,
+            36.1994251
+          ],
+          [
+            57.7057241,
+            36.2004308
+          ],
+          [
+            57.7076827,
+            36.2000216
+          ],
+          [
+            57.7078096,
+            36.2003179
+          ],
+          [
+            57.7094995,
+            36.2000303
+          ],
+          [
+            57.7093707,
+            36.1993111
+          ],
+          [
+            57.7088724,
+            36.1988232
+          ],
+          [
+            57.7082198,
+            36.1981551
+          ],
+          [
+            57.7072566,
+            36.1979228
+          ],
+          [
+            57.7066151,
+            36.1974209
+          ],
+          [
+            57.7064058,
+            36.1970395
+          ],
+          [
+            57.7051954,
+            36.1965677
+          ]
+        ]
+      },
+      "id": "tepe-damghani",
+      "type": "Feature",
+      "properties": {
+        "description": "Polygon representing the extent of the Tepe Damghani site, after Francfort 2014.",
+        "location_precision": "precise",
+        "title": "OSM location of Tepe Damghani",
+        "link": "http://pleiades.stoa.org/places/582929296/tepe-damghani"
+      }
+    }
+  ]
+}

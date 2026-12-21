@@ -3,10 +3,10 @@
   "title": "Roman siege ramp at Masada",
   "id": "89429547",
   "bbox": [
-    35.3502058,
-    31.3171876,
-    35.3502058,
-    31.3171876
+    35.3503595,
+    31.3161759,
+    35.3523174,
+    31.3170883
   ],
   "description": "The Roman siege ramp dates to the Roman siege of Masada in A.D. 72.",
   "connectsWith": [
@@ -18,8 +18,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.3502058,
-          31.3171876
+          35.3513709688,
+          31.3167038665
         ]
       },
       "properties": {

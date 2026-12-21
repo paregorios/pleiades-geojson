@@ -1,0 +1,22 @@
+{
+  "type": "FeatureCollection",
+  "title": "Gerousian baths",
+  "id": "15001556",
+  "description": "A bathing complex in Aphrodisias, known from epigraphic evidence, which was built in the first century AD by Myon Eusebes for the members of the Aphrodisian gerousia (council of elders), possibly on the same site as the later Tetrapylon Street Baths.",
+  "connectsWith": [
+    "638753"
+  ],
+  "names": [
+    "Gerousian baths",
+    "to balaneion to gerousion"
+  ],
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "description": "representative point"
+      }
+    }
+  ]
+}

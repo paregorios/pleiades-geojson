@@ -5,7 +5,7 @@
   "bbox": [
     -2.2561125,
     53.4741623,
-    -2.2531475,
+    -2.253156,
     53.4761171
   ],
   "description": "Site of a Roman fort and civilian settlement in the Castlefield area of modern Manchester.",
@@ -18,8 +18,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.2542770762,
-          53.4752933454
+          -2.25427759462,
+          53.4752931196
         ]
       },
       "properties": {
@@ -144,8 +144,8 @@
             53.4761171
           ],
           [
-            -2.2531475,
-            53.4760139
+            -2.253156,
+            53.4760169
           ],
           [
             -2.2532806,

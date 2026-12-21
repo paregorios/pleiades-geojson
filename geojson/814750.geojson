@@ -9,6 +9,9 @@
     27.0
   ],
   "description": "An ancient place, cited: BAtlas 83 C5 Wadi al-Qura'",
+  "names": [
+    "Wadi al-Qura'"
+  ],
   "features": [
     {
       "type": "Feature",

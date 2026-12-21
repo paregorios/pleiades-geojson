@@ -3,10 +3,10 @@
   "title": "Roman siege camp",
   "id": "426375172",
   "bbox": [
-    35.3620397,
-    31.3156706,
-    35.3620397,
-    31.3156706
+    35.3619914,
+    31.315022,
+    35.3627747,
+    31.3156546
   ],
   "description": "A siege camp dating to the Roman siege of the fortress of Masada in A.D. 72.",
   "connectsWith": [
@@ -18,8 +18,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.3620397,
-          31.3156706
+          35.3623883058,
+          31.3153466419
         ]
       },
       "properties": {

@@ -1,0 +1,19 @@
+{
+  "type": "FeatureCollection",
+  "title": "Tumulus Iuliae",
+  "id": "184066650",
+  "description": "The tumulus of Iulia, the daughter of Caius Iulius Caesar, which was located in the Campus Martius. Caesar's remains were also likely interred here following his cremation.",
+  "connectsWith": [
+    "423025",
+    "422863"
+  ],
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "description": "representative point"
+      }
+    }
+  ]
+}

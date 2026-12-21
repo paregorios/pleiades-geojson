@@ -3,10 +3,10 @@
   "title": "Thospitis Limne",
   "id": "874772",
   "bbox": [
-    42.2875378,
-    38.3074764,
-    43.6600693,
-    39.0050654
+    42.2875377,
+    38.3075421,
+    43.6589847,
+    39.0050189
   ],
   "description": "Lake Van, the largest lake in Asia Minor, is a saline soda lake.",
   "connectsWith": [
@@ -27,8 +27,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          42.9950019277,
-          38.6687552849
+          42.9933606328,
+          38.6643632509
         ]
       },
       "properties": {
